@@ -1,0 +1,10 @@
+# HR.yml
+---
+apiversion: HR.v1.0.0
+Country:
+  - countryCode: HR
+    countryName: Croatia
+    localName: Kroatien
+    region: Carinthia
+    localRegion: Kärnten
+    preferredLanguage: hr-HR
