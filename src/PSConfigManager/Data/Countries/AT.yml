@@ -1,9 +1,63 @@
 # AT.yml
 ---
-version: 1.0.0
-countries: !!map
-  AT:
-    name: Austria
-    c: AT
-    co: Österreich
-    countrycode: 40
+apiversion: AT.v1.0.0
+
+Countries:
+- &AT
+  countryCode: AT
+  countryName: Austria
+  localName: Österreich
+  c: AT
+  co: Österreich
+  countrycode: 40
+  preferredLanguage: de-AT
+
+Regions:
+- &Carinthia
+  RegionId: Carinthia
+  regionName: Carinthia
+  localRegion: Kärnten
+  Country: *AT
+
+Cities:
+  - &KL
+    City: Klagenfurt
+    PostalCode: "9020"
+    StreetAddress: Berthold-Schwarz-Straße 51
+    Region: *Carinthia
+
+  - &ZL
+    City: Klagenfurt
+    PostalCode: "9020"
+    StreetAddress: Fallegasse 3
+    Region: *Carinthia
+
+  - &MS
+    City: Maria Saal
+    PostalCode: "9063"
+    StreetAddress: Ratzendorf 2A
+    Region: *Carinthia
+
+  - &VK
+    City: Völkermarkt
+    PostalCode: "9100"
+    StreetAddress: Petzenweg 7
+    Region: *Carinthia
+
+
+Locations:
+- &ATKL
+  LocationId: ATKL
+  Address: *KL
+
+- &ATZL
+  LocationId: ATZL
+  Address: *ZL
+
+- &ATMS
+  LocationId: ATMS
+  Address: *MS
+
+- &ATVK
+  LocationId: ATVK
+  Address: *VK
